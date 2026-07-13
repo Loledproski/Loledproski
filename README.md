@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi 👋, I'm Harsh Mishra
 
-<!--
-**Loledproski/Loledproski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ♞ Creator of Knightfall Chess
 
-Here are some ideas to get you started:
+A Computer Science student passionate about web development, chess programming, and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Live Website**
+https://knightfall-chess.onrender.com
+
+💻 **Knightfall Repository**
+https://github.com/Loledproski/knightfall-chess
+
+---
+
+## 🚀 Currently Working On
+
+- ♟️ Knightfall Chess
+- 🌍 Online Multiplayer
+- 🤖 Chess AI
+- 🧠 Stockfish Analysis
+
+---
+
+## 🛠️ Tech Stack
+
+- JavaScript
+- Node.js
+- HTML
+- CSS
+- C++
+- Git
+- GitHub
+- Docker
+
+---
+
+## 📌 Featured Project
+
+### ♞ Knightfall Chess
+
+Modern multiplayer chess platform featuring:
+
+- AI opponents
+- Online matchmaking
+- Stockfish-powered move review
+- Interactive replay
+- Modern UI
+- Multiple board themes
+
+👉 https://knightfall-chess.onrender.com
+
+---
+
+⭐ Thanks for visiting my profile!
